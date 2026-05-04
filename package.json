@@ -1,8 +1,19 @@
 {
-  "name": "typeidentity",
+  "name": "identity-type",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unlight/identity-type.git"
+  },
+  "homepage": "https://github.com/unlight/identity-type#readme",
+  "bugs": {
+    "url": "https://github.com/unlight/identity-type/issues"
+  },
+  "keywords": ["typescript", "identity", "type", "alias", "utility-types"],
+  "description": "TypeScript identity type — type aliases that return the input type unchanged",
   "license": "MIT",
   "type": "module",
+  "main": "./index.ts",
   "module": "./index.ts",
   "types": "./index.ts",
   "files": ["./index.ts"]
